@@ -1,14 +1,22 @@
-# BTC Race 24h — a two-sleeve cbBTC bot
+# btc-race-24h-20261201-1800-ono10
 
-[![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800/vjmunggahari-ui/btc-race-24h-20261201-1800-ono10/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800/vjmunggahari-ui/btc-race-24h-20261201-1800-ono10/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/vjmunggahari-ui/btc-race-24h-20261201-1800-ono10/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/vjmunggahari-ui/btc-race-24h-20261201-1800-ono10/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
-Entry for [btc-race-24h-20261201-1800](https://make.fun/bounty/btc-race-24h-20261201-1800)
-on [make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800): race a BTC
-trading bot live for 24 hours on 1-minute cbBTC/USDC bars from the Orca
-Whirlpool, starting from $1,000 of paper money. The entry that ends the race
-window with the most money wins; only entries that made money on the
-published dev window race at all.
+Entry for [btc-race-24h-20261201-1800](https://make.fun/bounty/btc-race-24h-20261201-1800) on [make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800): race a BTC trading bot live for 24 hours on 1-minute cbBTC/USDC bars from the Orca Whirlpool, starting from $1,000 of paper money. The entry that ends the race window with the most money wins; only entries that made money on the published dev window race at all.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+The harness runs `node main.ts` (Node 22, type stripping, standard library only). `vendor/makefun-bars.ts` is a byte-identical copy of the kit's bars-replay/v1 SDK shim.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=j9vvzrcw&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
 
 ## Strategy
 
@@ -46,16 +54,6 @@ The dev window itself rises 286 bps with a buy-and-hold drawdown of only
 a synthetic fall-then-recover market (see `main.ts`, trailing-stop and
 re-entry rules), where it triggers at exactly −400 bps and re-enters at
 exactly a 60-bar return above +60 bps.
-
-## Run
-
-The harness runs `node main.ts` (Node 22, type stripping, standard library
-only). `vendor/makefun-bars.ts` is a byte-identical copy of the kit's
-bars-replay/v1 SDK shim.
-
-```
-node main.ts   # speaks agent-fun/bars-replay/v1 on stdin/stdout
-```
 
 ## Files
 
