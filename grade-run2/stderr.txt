@@ -1,0 +1,1 @@
+done: equity 1024381469 cash 1024381469 lots 3

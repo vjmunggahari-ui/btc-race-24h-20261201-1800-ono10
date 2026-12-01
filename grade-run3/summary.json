@@ -1,0 +1,235 @@
+{
+  "competition": "btc-race-24h-20261201-1800",
+  "phase": "dev",
+  "driver": "process",
+  "bot": {
+    "path": "/home/hatch/workspace/makefun/btc-race-24h-20261201-work-v2",
+    "commit": "a69708b51704b3fd5ef82fafdda7a340cdf5f3a2",
+    "source": "commit",
+    "dirty": false,
+    "snapshot_sha256": "49afaccf2c0e2f80fe9167c9be9263eefa3b35b224bc4beddb38c084a960fd68"
+  },
+  "status": "finished",
+  "error": null,
+  "valid": true,
+  "invalid_reason": null,
+  "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+      "kind": "bars-replay/v1",
+      "version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v24.22.1"
+    },
+    "scorer_version": "scorer@4e30ec5fea11a680ff1fc5d0b8beba22530273036163a8622acf417e17e30461",
+    "image_digest": null,
+    "dataset_sha256": "93c3a2c82e875ba479b9993b1a227de715f78d4d63c3eeaeb6643dd500b4ea4d",
+    "action_log_sha256": "daed4057b4613a7bd6d5cf7ffb72330c0f6405e52ae283074446c47b52fc3baf",
+    "seed": "3085207257362906057",
+    "performance": {
+      "kind": "bars-replay/v1",
+      "metrics": {
+        "net_pnl_quote_units": "23663801",
+        "return": "0.023663801",
+        "sharpe": "0.026309029",
+        "sortino": "0.040821902",
+        "max_drawdown": "0.017026848",
+        "win_rate": "1.000000000",
+        "trades": 21,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1665805",
+        "exposure": "0.873529597",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "23663801",
+            "trades": 21,
+            "fees_quote_units": "1665805"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "3085207257362906057",
+          "low_quote_units": "23663801",
+          "high_quote_units": "23663801"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "-7666374"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "-2593686"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "3097079"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "8396286"
+          },
+          {
+            "block": 4,
+            "pnl_quote_units": "5658821"
+          },
+          {
+            "block": 5,
+            "pnl_quote_units": "4269052"
+          },
+          {
+            "block": 6,
+            "pnl_quote_units": "-1206113"
+          },
+          {
+            "block": 7,
+            "pnl_quote_units": "-1080375"
+          },
+          {
+            "block": 8,
+            "pnl_quote_units": "12101693"
+          },
+          {
+            "block": 9,
+            "pnl_quote_units": "6050991"
+          },
+          {
+            "block": 10,
+            "pnl_quote_units": "-116885"
+          },
+          {
+            "block": 11,
+            "pnl_quote_units": "-1872070"
+          },
+          {
+            "block": 12,
+            "pnl_quote_units": "2365063"
+          },
+          {
+            "block": 13,
+            "pnl_quote_units": "1825581"
+          },
+          {
+            "block": 14,
+            "pnl_quote_units": "2801288"
+          },
+          {
+            "block": 15,
+            "pnl_quote_units": "1436525"
+          },
+          {
+            "block": 16,
+            "pnl_quote_units": "5700658"
+          },
+          {
+            "block": 17,
+            "pnl_quote_units": "-736199"
+          },
+          {
+            "block": 18,
+            "pnl_quote_units": "-465316"
+          },
+          {
+            "block": 19,
+            "pnl_quote_units": "-8600776"
+          },
+          {
+            "block": 20,
+            "pnl_quote_units": "5573169"
+          },
+          {
+            "block": 21,
+            "pnl_quote_units": "-517753"
+          },
+          {
+            "block": 22,
+            "pnl_quote_units": "-4999618"
+          },
+          {
+            "block": 23,
+            "pnl_quote_units": "-5757240"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "21989550"
+        },
+        "constraints": {
+          "min_trades": 1,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "93c3a2c82e875ba479b9993b1a227de715f78d4d63c3eeaeb6643dd500b4ea4d"
+        }
+      }
+    },
+    "cost": {
+      "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+      "micro_usd": null,
+      "priced_micro_usd": "0",
+      "lines": 0,
+      "unpriced_lines": 0,
+      "partial_lines": 0,
+      "inconsistent_lines": 0,
+      "tokens": {
+        "input": "0",
+        "output": "0",
+        "cache_read": "0",
+        "cache_write_5m": "0",
+        "cache_write_1h": "0",
+        "reasoning": "0"
+      },
+      "models": [],
+      "provenance": "none"
+    },
+    "authorship": {
+      "algo_version": 11,
+      "lines_total": 563,
+      "authored": 0,
+      "pasted": 0,
+      "read": 0,
+      "absent": 563,
+      "authored_coverage": "0.000000000",
+      "micro_usd_per_surviving_line": null,
+      "dead_spend": null
+    },
+    "eligibility": {
+      "ranked": true,
+      "prize_eligible": false,
+      "efficiency_eligible": false,
+      "reasons": [
+        "no_transcripts",
+        "coverage_below_gate",
+        "cost_unpriced"
+      ]
+    },
+    "flags": []
+  },
+  "result_sha256": "f3866db8748b0fceedc11efefac6aa3cbfc34420636c305b8ce7ee8edf3163a1",
+  "action_log_sha256": "daed4057b4613a7bd6d5cf7ffb72330c0f6405e52ae283074446c47b52fc3baf",
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.22.1. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "expected": null,
+  "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+  ],
+  "stderr_tail": "done: equity 1023663801 cash 1023663801 lots 3\n",
+  "quote_scale": 6
+}
